@@ -1,0 +1,32 @@
+{
+    "STU001": {
+        "address": "123 Main Street, University District",
+        "contact": "+1-555-0101",
+        "program": "Computer Science",
+        "year_of_study": "2nd Year"
+    },
+    "STU002": {
+        "address": "456 Oak Avenue, College Town",
+        "contact": "+1-555-0102",
+        "program": "Information Technology",
+        "year_of_study": "3rd Year"
+    },
+    "STU003": {
+        "address": "789 Pine Road, Campus Area",
+        "contact": "+1-555-0103",
+        "program": "Software Engineering",
+        "year_of_study": "1st Year"
+    },
+    "STU004": {
+        "address": "321 Elm Street, Student Housing",
+        "contact": "+1-555-0104",
+        "program": "Data Science",
+        "year_of_study": "2nd Year"
+    },
+    "STU005": {
+        "address": "654 Maple Drive, University Heights",
+        "contact": "+1-555-0105",
+        "program": "Cybersecurity",
+        "year_of_study": "4th Year"
+    }
+}
